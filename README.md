@@ -62,3 +62,4 @@ Set the Mix knob low on day one, around twenty or thirty percent, and resist pus
 Little Microshift is a product of Soundtoys. All product names and trademarks are the property of their respective owners. This page is an independent user perspective and is not affiliated with or endorsed by Soundtoys.
 
 <!-- m:812401a7fe -->
+
